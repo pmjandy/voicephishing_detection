@@ -141,6 +141,6 @@ Evaluation
 - F1이 아닌 오경보 비율을 기준으로 모델 선택(가벼운 TF-IDF 모델을 1차 필터로 함께 사용)
 
 ## 📋 상세 보고서
-설계서 [제작설계서.pdf]
-최종보고서 [
+설계서 [[제작설계서.pdf](https://github.com/pmjandy/voicephishing_detection/blob/main/제작설계서.pdf)]  
+최종보고서 [https://github.com/pmjandy/voicephishing_detection/blob/main/2025년%20한이음%20드림업%20프로젝트%20결과보고서.pdf]
 
