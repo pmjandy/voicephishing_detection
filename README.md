@@ -142,5 +142,5 @@ Evaluation
 
 ## 📋 상세 보고서
 설계서 [[제작설계서.pdf](https://github.com/pmjandy/voicephishing_detection/blob/main/제작설계서.pdf)]  
-최종보고서 [https://github.com/pmjandy/voicephishing_detection/blob/main/2025년%20한이음%20드림업%20프로젝트%20결과보고서.pdf]
+최종보고서 [https://github.com/pmjandy/voicephishing_detection/blob/main/결과보고서.pdf]
 
