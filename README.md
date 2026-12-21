@@ -1,3 +1,10 @@
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-Transformers-FFD21E)
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+[![Demo](https://img.shields.io/badge/Demo-HuggingFace%20Space-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Lilju/voicephishing_detection)
+
 # 📞 Voicephishing Detection(2025.04~2025.10)
 
 ## 🛜 HuggingFace URL
